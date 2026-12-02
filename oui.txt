@@ -145778,6 +145778,12 @@ A4FCE7     (base 16)		Huawei Device Co., Ltd.
 				Irvine  CA  92618
 				US
 
+04-C2-20   (hex)		Chengdu Ashining Technology Co.,Ltd.
+04C220     (base 16)		Chengdu Ashining Technology Co.,Ltd.
+				Room 208, 2nd Floor, Bulding 1, No. 898 Baicao Road, High-Tech Zone, Chengdu
+				Chengdu  Sichuan  610097
+				CN
+
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
@@ -194735,12 +194741,6 @@ E4DC16     (base 16)		EM Microelectronic
 				San Francisco  CA  94107
 				US
 
-0C-45-C6   (hex)		IEEE Registration Authority
-0C45C6     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
-				US
-
 E8-FB-99   (hex)		Espressif Inc.
 E8FB99     (base 16)		Espressif Inc.
 				Vistra Corporate Services Centre, Wickhams Cay II
@@ -194794,6 +194794,24 @@ A47AEB     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
 				CN
+
+28-C5-0A   (hex)		u-blox AG
+28C50A     (base 16)		u-blox AG
+				Zuercherstrasse, 68
+				Thalwil  Switzerland  CH-8800
+				CH
+
+0C-45-C6   (hex)		IEEE Registration Authority
+0C45C6     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
+48-84-12   (hex)		NEC Platforms, Ltd.
+488412     (base 16)		NEC Platforms, Ltd.
+				14-1, Shiba 4-chome
+				Minato-ku  Tokyo  108-8556
+				JP
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
@@ -243301,3 +243319,15 @@ EC877C     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
 				CN
+
+5C-2D-4A   (hex)		Micro-Star INTL CO., LTD.
+5C2D4A     (base 16)		Micro-Star INTL CO., LTD.
+				No.69, Lide St.,
+				Zhonghe Dist.,  New Taipei City  235
+				TW
+
+7C-7A-0B   (hex)		Synaptics Incorporated.
+7C7A0B     (base 16)		Synaptics Incorporated.
+				1109 McKay Drive
+				San Jose  CA  95131-1709
+				US
